@@ -1,0 +1,15 @@
+{
+    "download_path": "",
+    "default_format": "best",
+    "max_concurrent_downloads": 3,
+    "auto_convert_mp3": false,
+    "save_metadata": true,
+    "proxy": null,
+    "cookies_file": null,
+    "ffmpeg_location": null,
+    "theme": "System",
+    "recent_urls": [
+        "https://youtu.be/dX65wIDHvmo?list=RDMMu0CqY27IFyo",
+        "https://www.youtube.com/watch?v=1s8PArsf68M&list=RDMMu0CqY27IFyo&index=5"
+    ]
+}

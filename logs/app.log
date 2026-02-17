@@ -1,0 +1,36 @@
+2026-02-17 16:37:38 - main - INFO - Démarrage de l'application
+2026-02-17 16:37:41 - main - ERROR - Erreur fatale: '_tkinter.tkapp' object has no attribute 'recent_urls'
+Traceback (most recent call last):
+  File "/run/media/meyeul/Disque local1/Développement personnel/Python/Application Desktop/videos_download/src/main.py", line 24, in main
+    app = MainWindow()
+  File "/run/media/meyeul/Disque local1/Développement personnel/Python/Application Desktop/videos_download/src/gui/main_window.py", line 32, in __init__
+    self._create_widgets()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "/run/media/meyeul/Disque local1/Développement personnel/Python/Application Desktop/videos_download/src/gui/main_window.py", line 55, in _create_widgets
+    self._create_url_input()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/run/media/meyeul/Disque local1/Développement personnel/Python/Application Desktop/videos_download/src/gui/main_window.py", line 119, in _create_url_input
+    if self.recent_urls:
+       ^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/tkinter/__init__.py", line 2555, in __getattr__
+    return getattr(self.tk, attr)
+AttributeError: '_tkinter.tkapp' object has no attribute 'recent_urls'
+2026-02-17 16:38:14 - main - INFO - Démarrage de l'application
+2026-02-17 16:38:14 - main - ERROR - Erreur fatale: '_tkinter.tkapp' object has no attribute 'recent_urls'
+Traceback (most recent call last):
+  File "/run/media/meyeul/Disque local1/Développement personnel/Python/Application Desktop/videos_download/src/main.py", line 24, in main
+    app = MainWindow()
+  File "/run/media/meyeul/Disque local1/Développement personnel/Python/Application Desktop/videos_download/src/gui/main_window.py", line 32, in __init__
+    self._create_widgets()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "/run/media/meyeul/Disque local1/Développement personnel/Python/Application Desktop/videos_download/src/gui/main_window.py", line 55, in _create_widgets
+    self._create_url_input()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/run/media/meyeul/Disque local1/Développement personnel/Python/Application Desktop/videos_download/src/gui/main_window.py", line 119, in _create_url_input
+    if self.recent_urls:
+       ^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/tkinter/__init__.py", line 2555, in __getattr__
+    return getattr(self.tk, attr)
+AttributeError: '_tkinter.tkapp' object has no attribute 'recent_urls'
+2026-02-17 16:44:35 - main - INFO - Démarrage de l'application
+2026-02-17 16:54:42 - main - INFO - Démarrage de l'application
